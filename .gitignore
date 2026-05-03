@@ -36,3 +36,5 @@ sachindbms.txt
 guide.txt
 __pycache__/
 *.pyc
+
+.claude/
